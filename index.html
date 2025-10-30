@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío 5 - Todo List</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Sección resumen -->
+    <section class="resumen">
+      <h2>Resumen de tareas</h2>
+      <p>Total de tareas: <span id="total">0</span></p>
+      <p>Tareas realizadas: <span id="realizadas">0</span></p>
+    </section>
+
+    <!-- Sección lista de tareas -->
+    <section class="tareas">
+      <h2>Lista de Tareas</h2>
+
+      <div class="agregar-tarea">
+        <input type="text" id="nuevaTarea" placeholder="Escribe una nueva tarea">
+        <button id="btnAgregar">Agregar tarea</button>
+      </div>
+
+      <ul id="listaTareas"></ul>
+    </section>
+  </main>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
